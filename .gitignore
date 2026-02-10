@@ -1,0 +1,18 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Logs
+*.log
+alerts.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Virtual env
+venv/
+.env
+
+# Kali temp
+*.swp

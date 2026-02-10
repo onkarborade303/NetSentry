@@ -1,0 +1,6 @@
+{
+ "interface": "eth0",
+ "portscan_threshold": 10,
+ "bruteforce_threshold": 15,
+ "suspicious_ports": [21,22,23,3389,445]
+}
